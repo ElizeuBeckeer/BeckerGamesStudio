@@ -3,6 +3,7 @@
     Visual: Graphite + Turquoise
 */
 
+
 body{
     background:#d9e4ec;
     color:#2d3748;
@@ -11,6 +12,7 @@ body{
     font-family:Arial, Helvetica, sans-serif;
 }
 
+
 header{
     text-align:center;
     padding:15px 20px;
@@ -18,15 +20,20 @@ header{
     color:#fff;
 }
 
+
 header img{
     width:150px;
 }
+
 
 h1,h2,h3{
     font-family:Verdana,Tahoma;
 }
 
+
+
 /* MENU */
+
 
 nav{
     background:#34495e;
@@ -35,16 +42,19 @@ nav{
     font-weight:bold;
 }
 
+
 nav ul{
     margin:0;
     padding:12px 0;
     text-align:center;
 }
 
+
 nav li{
     display:inline;
     padding:10px;
 }
+
 
 nav a{
     color:#fff;
@@ -53,13 +63,17 @@ nav a{
     transition:.3s;
 }
 
+
 nav a:hover{
     background:#00bfa6;
     color:#fff;
     border-radius:5px;
 }
 
+
+
 /* CONTEÚDO */
+
 
 section{
     background:#ffffff;
@@ -70,12 +84,16 @@ section{
     box-shadow:0 4px 12px rgba(0,0,0,.10);
 }
 
+
+
 /* IMAGENS */
+
 
 img,
 video{
     max-width:100%;
 }
+
 
 .jogo-img{
     width:500px;
@@ -84,12 +102,52 @@ video{
     border-radius:10px;
 }
 
+
 .contato-img{
     width:60px;
     border-radius:10px;
 }
 
+iframe{
+    width:100%;
+    height:215px;
+    border-radius:10px;
+}
+
+
+.jogos-container{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+
+}
+
+
+
+.card-jogo{
+
+    width:350px;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+
+.card-jogo .jogo-img{
+
+    width:100%;
+    max-width:320px;
+    height:auto;
+
+}
+
+
+
 /* BOTÕES */
+
 
 button,
 .botao{
@@ -101,12 +159,16 @@ button,
     transition:.3s;
 }
 
+
 button:hover,
 .botao:hover{
     background:#009688;
 }
 
+
+
 /* FOOTER */
+
 
 footer{
     background:#34495e;
@@ -118,7 +180,10 @@ footer{
     border-radius:12px;
 }
 
+
+
 /* RESPONSIVO */
+
 
 @media all and (min-width:960px){
 
@@ -129,19 +194,30 @@ footer{
 
 }
 
+
+
 @media all and (max-width:480px){
 
     nav{
         height:100%;
     }
 
+
     nav li{
         display:block;
         padding:10px;
     }
 
+
     .jogo-img{
         width:100%;
+    }
+
+
+    .card-jogo{
+
+        width:100%;
+
     }
 
 }
